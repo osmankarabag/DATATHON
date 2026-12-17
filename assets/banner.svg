@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Bilişsel Performans Tahmini">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#304B8E"/><stop offset="1" stop-color="#4688BD"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#83D7EA" opacity="0.22"/></pattern>
+<linearGradient id="scan" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#83D7EA" stop-opacity="0"/><stop offset="1" stop-color="#83D7EA" stop-opacity="0.55"/></linearGradient>
+<clipPath id="kart"><rect width="1200" height="280" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#kart)">
+<rect width="1200" height="280" fill="url(#bg)"/>
+<rect width="1200" height="280" fill="url(#dots)"/>
+<path d="M0 236 C 220 200, 420 270, 640 236 S 1000 192, 1200 228 L1200 280 L0 280 Z" fill="#F0EFE0" opacity="0.08"/>
+<path d="M0 256 C 260 230, 480 284, 720 254 S 1040 230, 1200 250 L1200 280 L0 280 Z" fill="#83D7EA" opacity="0.10"/>
+<rect x="72" y="62" width="150" height="30" rx="15" fill="#83D7EA"/>
+<text x="147.0" y="83" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#304B8E">VERİ BİLİMİ</text>
+<text x="70" y="150" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="47" font-weight="700" fill="#F0EFE0">Bilişsel Performans Tahmini</text>
+<rect x="72" y="170" width="64" height="4" rx="2" fill="#83D7EA"/>
+<text x="72" y="206" font-family="Segoe UI, Ubuntu, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="600" fill="#F0EFE0" opacity="0.9">Stacking ensemble · Optuna · OOF RMSE 1.22</text>
+<text x="72" y="240" font-family="Consolas, Menlo, monospace" font-size="14" fill="#F0EFE0" opacity="0.6">github.com/osmankarabag</text>
+<rect x="880" y="100" width="34" height="120" rx="5" fill="#83D7EA" opacity="0.6"/><rect x="930" y="135" width="34" height="85" rx="5" fill="#F0EFE0" opacity="0.35"/><rect x="980" y="80" width="34" height="140" rx="5" fill="#83D7EA" opacity="0.6"/><rect x="1030" y="115" width="34" height="105" rx="5" fill="#F0EFE0" opacity="0.35"/><rect x="1080" y="55" width="34" height="165" rx="5" fill="#83D7EA" opacity="0.6"/><line x1="866" y1="222" x2="1130" y2="222" stroke="#F0EFE0" stroke-width="2" opacity="0.5"/><path d="M897 120 L947 150 L997 95 L1047 115 L1097 55" fill="none" stroke="#F0EFE0" stroke-width="3" stroke-linejoin="round"/><circle cx="897" cy="120" r="6" fill="#83D7EA" stroke="#304B8E" stroke-width="2"/><circle cx="947" cy="150" r="6" fill="#83D7EA" stroke="#304B8E" stroke-width="2"/><circle cx="997" cy="95" r="6" fill="#83D7EA" stroke="#304B8E" stroke-width="2"/><circle cx="1047" cy="115" r="6" fill="#83D7EA" stroke="#304B8E" stroke-width="2"/><circle cx="1097" cy="55" r="6" fill="#83D7EA" stroke="#304B8E" stroke-width="2"/>
+</g>
+</svg>

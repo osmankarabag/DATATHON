@@ -1,4 +1,4 @@
-# 🧠 Bilişsel Performans Tahmini — Datathon
+<p align="center"><img src="assets/banner.svg" alt="Bilişsel Performans Tahmini — Datathon" width="100%"></p>
 
 <div align="center">
 
